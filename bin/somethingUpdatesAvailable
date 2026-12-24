@@ -241,4 +241,4 @@ END {
     if (count == 0) exit(1)
     if (! isTerse && updateHint != "") print updateHint
 }
-' <(getIgnoreList | outputOrPrintf 'dummy-package never\n') -
+' <(getIgnoreList | inputOrPrintf 'dummy-package never\n') -
